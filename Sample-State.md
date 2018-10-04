@@ -4,14 +4,17 @@
     pictures: {
       1: {
         id: 1,
-        title: "bluebirds & blueberries",
-        authorId: 11,
+        title: "Pics on pics on pics",
+        file_name: "my_first_picture",
+        location: "the moon",
+        views: 1000000,
+        tags: [awesome sauce, ]
       }
     },
     users: {
-      11: {
-        id: 11,
-        username: "blue_macaw"       
+      1: {
+        id: 1,
+        username: "DevO"       
       }
     }
   },
