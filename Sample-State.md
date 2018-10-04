@@ -8,7 +8,7 @@
         file_name: "my_first_picture",
         location: "the moon",
         views: 1000000,
-        tags: [awesome sauce, ]
+        tags: [awesome sauce, good times]
       }
     },
     users: {
