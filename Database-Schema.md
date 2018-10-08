@@ -14,7 +14,7 @@ column name | data type | details
 column name | data type | details
 -|-|-
 `id` | integer | not null, primary key
-`picture_id` | integer | not null, indexed, foreign key
+`photo_id` | integer | not null, indexed, foreign key
 `user_id_id` | integer | not null, indexed, foreign key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
@@ -25,7 +25,7 @@ column name | data type | details
 `id` | integer | not null, primary key
 `body` | text | not null
 `reply_id` | integer | not null, indexed, foreign key
-`picture_id` | integer | not null, indexed foreign key
+`photo_id` | integer | not null, indexed foreign key
 `user_id` | integer | not null, indexed, foreign key
 `created_at` | datetime | not  null
 `updated_at` | datetime | not null
@@ -34,7 +34,7 @@ column name | data type | details
 column name | data type | details
 -|-|-
 `id` | integer | not null, primary key
-`picture_id` | integer | not null, indexed, foreign key
+`photo_id` | integer | not null, indexed, foreign key
 `user_id_id` | integer | not null, indexed, foreign key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
