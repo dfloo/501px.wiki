@@ -1,0 +1,29 @@
+## Frontend Routes
+Our components are organized as follows:
+
+* `Root`
+  * `App`
+    * `NavBar`
+    * (main component goes here)
+    * `Footer`
+The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
+
+* `/`
+  * `Splash`
+* `/login`
+SessionForm
+* `/signup`
+SessionForm
+* `/feed`
+  * `PhotoIndex`
+    * `PhotoIndexItem`
+* `/users/:userId`
+  * `ProfileComponent`
+  * `PhotoIndex`
+    * `PhotoIndexItem`
+* `/photos/new`
+  * `PhotoForm`
+* `/photos/:photoId`
+  * `PhotoShow`
+* `/photoss/:photoId/edit`
+  * `PhotoForm`
