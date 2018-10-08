@@ -14,6 +14,6 @@ session
 * `POST /api/photos` - creates a photo
 * `PATCH /api/photos/:id` - edit a photo
 * `DELETE /api/photos/:id` - remove a photo
-likes
-* `POST /api/chirps/:chirp_id/likes` - like a photo
-* `DELETE /api/chirps/:chirp_id/likes` - unlike a photo
+### `likes`
+* `POST /api/photos/:photo_id/likes` - like a photo
+* `DELETE /api/photos/:photo_id/likes` - unlike a photo
