@@ -22,7 +22,8 @@
 * `DELETE /api/photos/:photo_id/likes` - unlike a photo
 
 ### `comments`
-* `GET /api/comments/:id` - returns a comment
-* `POST /api/comments` - creates a new comment
-* `PATCH /api/comments/:id` - edit a comment
-* `DELETE /api/comments/:id` - remove a comment 
+* `GET /api/photos/:photo_id/comments` - returns all comments associated with a photo
+* `GET /api/photos/:photo_id/comments/:id` - returns a single comment
+* `POST /api/photos/:photo_id/comments` - creates a new comment
+* `PATCH /api/photos/:photo_id/comments/:id` - edit a comment
+* `DELETE /api/photos/:photo_id/comments/:id` - remove a comment 
