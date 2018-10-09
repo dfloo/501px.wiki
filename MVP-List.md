@@ -18,6 +18,8 @@
 ### 6.  Profile Page (10/18/2018, 1 day)
 * Users have a public profile page that shows all their pictures
 ### 7.  production README (10/19/2018, 1/2 day)
-### 8.  Bonus: Likes
+### 8.  Bonus: Comments/Likes
+* Logged in users can like and comment on photos
 ### 9.  Bonus: Discover
+* Users can view pictures from all users 
 
