@@ -4,14 +4,12 @@ column name | data type | details
 `id` | integer | not null, primary key
 `username` | string | not null, indexed, unique
 `email` | string | not null, indexed, unique
-`follows_id` | integer | indexed foreign key
 `password_digest` | string | not null
 `session_token` | string | not null, indexed, unique
 `created_at` | datetime | not  null
 `updated_at` | datetime | not null
 * index on `username`, unique: true`
 * index on `session_token, unique: true`
-* `follows_id` references `users`
 
 ## `photos`
 column name | data type | details
@@ -23,6 +21,16 @@ column name | data type | details
 `updated_at` | datetime | not null
 * `user_id` references `users`
 * index on `user_id`
+
+## `follows`
+column name | data type | details
+-|-|-
+`id` | integer | not null, primary key
+`follower_id` | integer | not null, indexed, foreign key
+`followee_id` | integer | not null, indexed, foreign key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+* `follower_id` and `followee_id` reference `users`
 
 ## `likes`
 column name | data type | details
