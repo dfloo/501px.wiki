@@ -1,9 +1,23 @@
-## MVP List
+# MVP List
+501px, a 500px clone, is a photography portfolio application that allows users to publicly share their photographs, that can be viewed and liked by other users. 
 
-### 1. Post Pictures
-### 2. Follows
-### 3. Home Feed
-### 4. Profile Page
-### 5. Bonus: Tags
-### 6. Bonus: Discover
-### 7. Bonus: Notifications
+### 1.  Hosting on Heroku (10/09/2018)
+### 2.  New account creation, login, and guest/demo login (10/10/2018, 2 days)
+* Users can sign up, log in, and log out
+* Users can use demo login to try the site
+* Users can't user certain features without logging in
+### 3.  Post Pictures (10/12/2018, 2 days)
+* Logged in users can post pictures
+* Users can view other users pictures
+* Logged in users can edit existing pictures
+### 4.  Follows (10/14/2018, 2 days)
+* Logged in Users can follow other users
+* The following & followers count is displayed for each user
+### 5.  Home Feed (10/15/2018, 1 day)
+* Logged in users can view pictures from users they follow in their home feed. 
+### 6.  Profile Page (10/18/2018, 1 day)
+* Users have a public profile page that shows all their pictures
+### 7.  production README (10/19/2018, 1/2 day)
+### 8.  Bonus: Tags
+### 9.  Bonus: Discover
+
