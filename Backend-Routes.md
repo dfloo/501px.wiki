@@ -4,7 +4,8 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/users` - returns the user information
+* `GET /api/users` - returns all users information
+* `GET /api/users/:id` - returns single user information
 * `POST /api/users` - sign up
 ### `session`
 * `POST /api/session` - log in
