@@ -4,9 +4,9 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/users` - returns the user information of displayed chirps and for the User Search feature
+* `GET /api/users` - returns the user information
 * `POST /api/users` - sign up
-session
+### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
@@ -22,13 +22,7 @@ session
 * `DELETE /api/photos/:photo_id/likes` - unlike a photo
 
 ### `comments`
-*`GET /api/comments/:id` - returns a comment
-*`POST /api/comments` - creates a new comment
-*`PATCH /api/comments/:id` - edit a comment
-*`DELETE /api/comments/:id` - remove a comment 
-
-### `galleries`
-*`GET /api/galleries/:id` - returns a gallery
-*`POST /api/galleries` - creates a new gallery
-*`PATCH /api/galleries/:id` - edit a gallery
-*`DELETE /api/galleries/:id` - remove a gallery 
+* `GET /api/comments/:id` - returns a comment
+* `POST /api/comments` - creates a new comment
+* `PATCH /api/comments/:id` - edit a comment
+* `DELETE /api/comments/:id` - remove a comment 
