@@ -1,6 +1,6 @@
 # Welcome to the 501px wiki!
 
-[501px Live] (https://500px.com)
+[501px Live](www.google.com)
 
 * [Database Schema](https://github.com/dfloo/501px/wiki/Database-Schema)
 * [Frontend Routes](https://github.com/dfloo/501px/wiki/Frontend-Routes)
