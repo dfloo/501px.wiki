@@ -8,13 +8,16 @@
         file_name: "my_first_picture",
         location: "the moon",
         views: 1000000,
-        tags: [awesome sauce, good times]
+        likes: 1000000
       }
     },
     users: {
       1: {
         id: 1,
-        username: "DevO"       
+        username: "DevO",
+        email: "devin.flood@email.com"
+        followers_ids: [2, 3, 4],
+        followee_ids: [2, 3, 4]
       }
     }
   },
