@@ -6,10 +6,16 @@
 * Users can sign up, log in, and log out
 * Users can use demo login to try the site
 * Users can't use certain features without logging in
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 ### 3.  Post Pictures (CRUD - 10/12/2018, 2 days)
 * Logged in users can post new pictures
 * Logged in users can edit their existing pictures
 * Users can view posted pictures
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 ### 4.  Follows (10/14/2018, 2 days)
 * Logged in Users can follow other users
 * The following & followers count is displayed for each user
