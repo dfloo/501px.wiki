@@ -5,9 +5,8 @@
       1: {
         id: 1,
         title: "Pics on pics on pics",
-        file_name: "my_first_picture",
+        fileName: "my_first_picture",
         location: "the moon",
-        views: 1000000,
         likes: 1000000
       }
     },
@@ -16,8 +15,8 @@
         id: 1,
         username: "DevO",
         email: "devin.flood@email.com"
-        followers_ids: [2, 3, 4],
-        followee_ids: [2, 3, 4]
+        followersIds: [2, 3, 4],
+        followeeIds: [2, 3, 4]
       }
     }
   },
