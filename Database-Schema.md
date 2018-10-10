@@ -16,6 +16,7 @@ column name | data type | details
 -|-|-
 `id` | integer | not null, primary key
 `user_id` | string | not null, indexed
+`title` | string | not null
 `photo_url` | string | not null
 `created_at` | datetime | not  null
 `updated_at` | datetime | not null
